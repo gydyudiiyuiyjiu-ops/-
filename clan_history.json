@@ -1,0 +1,151 @@
+{
+  "3055963170": {
+    "initial_total_glory": 60114,
+    "initial_weekly_glory": 0,
+    "started_at": 1796372251.6716833,
+    "history": [
+      {
+        "t": 1796372251,
+        "time": "13:47",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796372287,
+        "time": "13:48",
+        "total_glory": 60114,
+        "weekly_glory": 18501,
+        "weekly_gained": 18501,
+        "total_gained": 0
+      },
+      {
+        "t": 1796372338,
+        "time": "13:49",
+        "total_glory": 60114,
+        "weekly_glory": 18501,
+        "weekly_gained": 18501,
+        "total_gained": 0
+      },
+      {
+        "t": 1796372366,
+        "time": "13:49",
+        "total_glory": 60542,
+        "weekly_glory": 18929,
+        "weekly_gained": 18929,
+        "total_gained": 428
+      },
+      {
+        "t": 1796372415,
+        "time": "13:50",
+        "total_glory": 60542,
+        "weekly_glory": 18929,
+        "weekly_gained": 18929,
+        "total_gained": 428
+      },
+      {
+        "t": 1796372464,
+        "time": "13:51",
+        "total_glory": 60542,
+        "weekly_glory": 18929,
+        "weekly_gained": 18929,
+        "total_gained": 428
+      },
+      {
+        "t": 1796372527,
+        "time": "13:52",
+        "total_glory": 60542,
+        "weekly_glory": 18929,
+        "weekly_gained": 18929,
+        "total_gained": 428
+      },
+      {
+        "t": 1796372590,
+        "time": "13:53",
+        "total_glory": 60542,
+        "weekly_glory": 18929,
+        "weekly_gained": 18929,
+        "total_gained": 428
+      },
+      {
+        "t": 1796372863,
+        "time": "13:58",
+        "total_glory": 60542,
+        "weekly_glory": 18929,
+        "weekly_gained": 18929,
+        "total_gained": 428
+      },
+      {
+        "t": 1796372915,
+        "time": "13:58",
+        "total_glory": 60542,
+        "weekly_glory": 18929,
+        "weekly_gained": 18929,
+        "total_gained": 428
+      },
+      {
+        "t": 1796372941,
+        "time": "13:59",
+        "total_glory": 62338,
+        "weekly_glory": 20725,
+        "weekly_gained": 20725,
+        "total_gained": 2224
+      },
+      {
+        "t": 1796373008,
+        "time": "14:00",
+        "total_glory": 62338,
+        "weekly_glory": 20725,
+        "weekly_gained": 20725,
+        "total_gained": 2224
+      },
+      {
+        "t": 1796373054,
+        "time": "14:00",
+        "total_glory": 62338,
+        "weekly_glory": 20725,
+        "weekly_gained": 20725,
+        "total_gained": 2224
+      },
+      {
+        "t": 1796373167,
+        "time": "14:02",
+        "total_glory": 62640,
+        "weekly_glory": 21027,
+        "weekly_gained": 21027,
+        "total_gained": 2526
+      },
+      {
+        "t": 1796373306,
+        "time": "14:05",
+        "total_glory": 62650,
+        "weekly_glory": 21037,
+        "weekly_gained": 21037,
+        "total_gained": 2536
+      },
+      {
+        "t": 1796373358,
+        "time": "14:06",
+        "total_glory": 62650,
+        "weekly_glory": 21037,
+        "weekly_gained": 21037,
+        "total_gained": 2536
+      }
+    ],
+    "last_info": {
+      "clan_id": "3055963170",
+      "clan_name": "Z\u1d07\u0274\u026a\u0274\u2000C\u029f\u1d00\u0274!!",
+      "captain_uid": 2741649390,
+      "level": 5,
+      "capacity": 50,
+      "member_count": 49,
+      "slogan": "GLORY KARO BACCHA LOG",
+      "region": "IND",
+      "honor_points": 202649,
+      "total_glory": 62650,
+      "weekly_glory": 21037,
+      "next_reward_at": 1796596200
+    }
+  }
+}
